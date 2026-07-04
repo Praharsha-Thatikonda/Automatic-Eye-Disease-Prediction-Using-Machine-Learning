@@ -1,0 +1,8 @@
+# Python 3.13 compatible dependencies
+# Upgraded from Python 3.7 legacy versions (TF 1.14, keras 2.3, sklearn 0.22)
+
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+tensorflow>=2.16.0

@@ -1,0 +1,8 @@
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7374404/
+https://www.nature.com/articles/s41596-020-0324-6
+https://www.nature.com/articles/s41467-021-25138-w
+https://arxiv.org/pdf/2311.02189v4
+https://github.com/OmarMedhat22/Iris-Recognition-CASIA-Iris-Thousand/blob/master/image_aug.py
+https://github.com/weblineindia/AIML-Pupil-Detection/blob/master/pupil_detection.py
+https://github.com/stevenshci/PupilSense
+https://pyimagesearch.com/2017/04/24/eye-blink-detection-opencv-python-dlib/
